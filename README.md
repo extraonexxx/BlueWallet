@@ -96,6 +96,15 @@ npm run test
 Lint, unit and integration tests. End-to-end tests: Detox for iOS and Android in `tests/e2e`, Appium for Mac Catalyst in `tests/e2e-appium` (see its [README](tests/e2e-appium/README.md)).
 
 
+To test a custom Electrum server in a development build, enter the
+hostname and the port for the selected transport in Electrum settings.
+With **Use SSL** enabled, choose the server's TLS port. BlueWallet's
+connection test negotiates Electrum protocol `1.4` and sends a ping
+before saving the server. If you found a Bitcoin API through
+[Chain.Love](https://bitcoin.chain.love/toolbox/apis), check whether the
+provider also offers an Electrum socket. An HTTPS URL alone cannot
+be used in the host field.
+
 ## LICENSE
 
 MIT
